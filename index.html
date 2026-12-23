@@ -869,7 +869,6 @@ footer .disclaimer { margin-left: auto; color: var(--muted); }
         <li><a href="#campaign" data-view="campaign">Campaign</a></li>
         <li><a href="#next" data-view="next"><span class="long">My career aspirations</span><span class="short">Aspirations</span></a></li>
         <li><a href="#downloads" data-view="downloads">Downloads</a></li>
-        <li><a href="#beyond" data-view="beyond"><span class="long">Beyond the resume</span><span class="short">Beyond</span></a></li>
       </ul>
     </nav>
   </div>
@@ -1214,58 +1213,6 @@ footer .disclaimer { margin-left: auto; color: var(--muted); }
     </table>
   </section>
 
-  <!-- ================= BEYOND THE RESUME ================= -->
-  <section class="view" id="beyond" aria-labelledby="t-beyond">
-    <div class="vhead">
-      <div class="vnum">Beyond the resume</div>
-      <h1 class="sr-only" id="t-beyond">Beyond the resume</h1>
-    </div>
-
-    <p class="books-intro">A few things that may tell you more about the person behind this application.</p>
-
-    <h2 class="subhead">What I read</h2>
-    <ul class="books">
-      <li>
-        <p class="btitle">Shareholder Activism in Japan and Beyond</p>
-        <p class="bauthor">Edited by Hiroshi Oda, Moritz Bälz and Harald Baum · 2026</p>
-      </li>
-      <li>
-        <p class="btitle">King Icahn<span class="bsub">: The Biography of a Renegade Capitalist</span></p>
-        <p class="bauthor">Mark Stevens · 1993</p>
-      </li>
-      <li>
-        <p class="btitle">Dear Chairman<span class="bsub">: Boardroom Battles and the Rise of Shareholder Activism</span></p>
-        <p class="bauthor">Jeff Gramm · 2016</p>
-      </li>
-      <li>
-        <p class="btitle">Quality of Earnings<span class="bsub">: The Investor's Guide to How Much Money a Company Is Really Making</span></p>
-        <p class="bauthor">Thornton L. O'glove, with Robert Sobel · 1987</p>
-      </li>
-      <li>
-        <p class="btitle">Going Public<span class="bsub">: How Silicon Valley Rebels Loosened Wall Street's Grip on the IPO and Sparked a Revolution</span></p>
-        <p class="bauthor">Dakin Campbell · 2022</p>
-      </li>
-    </ul>
-
-    <h2 class="subhead">My hobbies</h2>
-    <ul class="books">
-      <li>
-        <p class="btitle">Soccer</p>
-        <p class="hnote">I play for Altitude FC, a local club in Singapore.</p>
-      </li>
-      <li>
-        <p class="btitle">Running</p>
-        <p class="hnote">I run three to four times a week, and finished the Milan Marathon in 2025, in 3 hours 38 minutes.</p>
-      </li>
-    </ul>
-
-    <h2 class="subhead">My interest in South Korea, before the campaign</h2>
-    <figure class="photo-fig">
-      <img src="assets/seoul-2023.jpg" alt="Siwar GRICH under an umbrella in front of the National Folk Museum of Korea, Seoul, South Korea" width="360" height="480" loading="lazy">
-      <figcaption>National Folk Museum of Korea, Gyeongbokgung Palace, Seoul, South Korea · 2023</figcaption>
-    </figure>
-  </section>
-
 </main>
 
 <!-- ================= Persistent footer ================= -->
@@ -1278,7 +1225,7 @@ footer .disclaimer { margin-left: auto; color: var(--muted); }
 
 <script>
 (function () {
-  var VIEWS = ["home", "background", "campaign", "next", "downloads", "beyond"];
+  var VIEWS = ["home", "background", "campaign", "next", "downloads"];
   var navLinks = Array.prototype.slice.call(document.querySelectorAll(".mainnav a"));
   var roleLinks = Array.prototype.slice.call(document.querySelectorAll(".rolenav a"));
   var currentRole = "1";
@@ -1333,7 +1280,7 @@ footer .disclaimer { margin-left: auto; color: var(--muted); }
       if (a.dataset.view === view) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
     });
-    var titles = { home: "Siwar GRICH", background: "Background", beyond: "Beyond the resume", campaign: "The Campaign", next: "My career aspirations", downloads: "Downloads" };
+    var titles = { home: "Siwar GRICH", background: "Background", campaign: "The Campaign", next: "My career aspirations", downloads: "Downloads" };
     document.title = view === "home" ? "Siwar GRICH" : titles[view] + " · Siwar GRICH";
   }
 
